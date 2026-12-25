@@ -9,20 +9,18 @@ int main() {
 
     cout<<"NUMBER GUESSING GAME \n";
     int guessNum ;
-    cout<<"Enter Your Guess : ";
-    cin>>guessNum;
     int attempts = 0;
     
     do{
+       cout<<"Enter Your Guess : ";
+       cin>>guessNum;
+       attempts++;
        if(guessNum > targetNumber){
             cout<<"The guess is higher.\n";
         }
         else if(guessNum < targetNumber){
             cout<<"The guess is Low.\n";
         }
-        cout<<"Enter Your Guess : ";
-        cin>>guessNum;
-        attempts++;
     }while(guessNum != targetNumber);
     
     cout<<"Congratulation your guess is correct!\n";
